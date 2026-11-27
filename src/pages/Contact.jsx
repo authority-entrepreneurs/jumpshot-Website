@@ -3,6 +3,7 @@ import usePageTitle from '../components/usePageTitle';
 import PageHero from '../components/PageHero';
 import Button from '../components/Button';
 import FindUs from '../components/FindUs';
+import ContactForm from '../components/ContactForm';
 
 export default function Contact() {
   usePageTitle('Contact');
@@ -26,6 +27,7 @@ export default function Contact() {
         </div>
       </section>
       <FindUs dark />
+      <ContactForm />
     </>
   );
 }

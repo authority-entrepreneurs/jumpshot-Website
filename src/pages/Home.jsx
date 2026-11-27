@@ -3,6 +3,7 @@ import usePageTitle from '../components/usePageTitle';
 import PageHero from '../components/PageHero';
 import Button from '../components/Button';
 import FindUs from '../components/FindUs';
+import ContactForm from '../components/ContactForm';
 
 const AFFILIATES = [
   { name: 'Because We Can Sports', href: LINKS.bwcSports, logo: 'bwc-logo-retina.png', newTab: true },
@@ -73,6 +74,7 @@ export default function Home() {
       </section>
 
       <FindUs />
+      <ContactForm />
     </>
   );
 }
