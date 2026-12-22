@@ -28,6 +28,7 @@ export const MAIN_NAV = [
   { label: 'About Us', to: '/about-us/' },
   { label: 'Affiliates', to: '/affiliates/' },
   { label: 'Sponsors', to: '/sponsors/' },
+  { label: 'Birthday Parties', to: '/birthday-parties/' },
   { label: 'Contact', to: '/contact/' },
   { label: 'Book Online', href: LINKS.bookCourt },
 ];
@@ -36,6 +37,7 @@ export const FOOTER_NAV = [
   { label: 'About Us', to: '/about-us/' },
   { label: 'Affiliates', to: '/affiliates/' },
   { label: 'Sponsors', to: '/sponsors/' },
+  { label: 'Birthday Parties', to: '/birthday-parties/' },
   { label: 'Contact', to: '/contact/' },
   { label: 'FAQ', to: '/faq/' },
 ];

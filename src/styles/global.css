@@ -976,6 +976,40 @@ p:last-child {
   }
 }
 
+/* Six links + the CTA: keep each label on one line until the burger menu takes over. */
+@media (min-width: 921px) {
+  .nav__link,
+  .nav__cta {
+    white-space: nowrap;
+  }
+}
+@media (min-width: 921px) and (max-width: 1100px) {
+  .site-header__inner {
+    gap: 16px;
+  }
+  .site-header__logo img {
+    width: 170px;
+  }
+  .nav__list {
+    gap: 0;
+  }
+  .nav__link {
+    padding: 10px 7px;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+  }
+  .nav__link::after {
+    left: 7px;
+    right: 7px;
+  }
+  .nav__cta {
+    margin-left: 6px;
+    padding: 11px 12px;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+  }
+}
+
 @media (max-width: 920px) {
   :root {
     --header-h: 72px;

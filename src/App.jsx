@@ -6,6 +6,7 @@ import Affiliates from './pages/Affiliates';
 import Sponsors from './pages/Sponsors';
 import Contact from './pages/Contact';
 import Faq from './pages/Faq';
+import BirthdayParties from './pages/BirthdayParties';
 import FutureAthletes from './pages/FutureAthletes';
 import FutureAthletesLanding from './pages/FutureAthletesLanding';
 import NotFound from './pages/NotFound';
@@ -21,6 +22,7 @@ export default function App() {
         <Route path="sponsors" element={<Sponsors />} />
         <Route path="contact" element={<Contact />} />
         <Route path="faq" element={<Faq />} />
+        <Route path="birthday-parties" element={<BirthdayParties />} />
         <Route path="landing-page" element={<FutureAthletes />} />
         <Route path="landing-page-2" element={<FutureAthletesLanding />} />
         {/* WordPress served the "home" page slug as a redirect to / */}
