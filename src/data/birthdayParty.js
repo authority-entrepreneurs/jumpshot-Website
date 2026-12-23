@@ -2,10 +2,9 @@
 // Pricing and rules mirror the Shootin' School birthday party form
 // (shootin-school/src/Pages/BirthdayPartiesRegistration), so change both together.
 
-// TODO: swap for the JumpShotz webhook once it exists. Until then requests go to the
-// Shootin' School GHL webhook, marked with `source` below so the two can be told apart.
+// The JumpShotz GHL webhook. Each request also carries `source` below.
 export const BIRTHDAY_WEBHOOK_URL =
-  'https://services.leadconnectorhq.com/hooks/CL8kBGrERKWFyIMGQBcF/webhook-trigger/96ab0772-cf86-44b3-bcf8-cf289513bddc';
+  'https://services.leadconnectorhq.com/hooks/rKIIhIYNcy823sk2IufS/webhook-trigger/nvISECl40uPMOIvQNmif';
 
 export const BIRTHDAY_SOURCE = 'JumpShotz Website';
 
