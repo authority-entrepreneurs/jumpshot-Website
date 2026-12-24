@@ -4,7 +4,7 @@ export const LINKS = {
   shootinSchool: 'https://shootinschool.com/',
   bwcSports: 'https://bwcsports.com',
   stingrays: 'https://stingraysaau.com/',
-  siAlumniLeague: 'https://sialumleague.com',
+  siAlumniLeague: 'https://sialumnileague.com/',
   maffeoFoundation: 'https://maffeofoundation.org/',
   islandAutoInventory: 'https://www.islandautogroup.com/new-inventory/index.htm',
   futureAthletesSingle: 'https://app.moonclerk.com/pay/79012neyghwq',
