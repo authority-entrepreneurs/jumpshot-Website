@@ -66,7 +66,7 @@ const AFFILIATES = [
           suitable to their busy schedules. We allow teams to choose the days and times that work best for them. The
           schedule will be given out ahead of time so you can plan with your team accordingly. Go to{' '}
           <a href={LINKS.siAlumniLeague} {...ext}>
-            sialumleague.com
+            sialumnileague.com
           </a>{' '}
           to check out more and sign up.
         </p>
