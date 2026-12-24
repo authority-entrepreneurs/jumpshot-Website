@@ -2,9 +2,11 @@
 // Pricing and rules mirror the Shootin' School birthday party form
 // (shootin-school/src/Pages/BirthdayPartiesRegistration), so change both together.
 
-// The JumpShotz GHL webhook. Each request also carries `source` below.
-export const BIRTHDAY_WEBHOOK_URL =
-  'https://services.leadconnectorhq.com/hooks/rKIIhIYNcy823sk2IufS/webhook-trigger/nvISECl40uPMOIvQNmif';
+// Requests go to our backend, which saves them for the admin panel (JumpShotz
+// tab under Birthday Parties) and forwards them to the JumpShotz GHL webhook.
+// Set VITE_API_BASE_URL (e.g. in Amplify) to point at another backend.
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ;
+export const BIRTHDAY_ENDPOINT = `${API_BASE_URL}/customer/jumpshotz/birthday-party-registration/`;
 
 export const BIRTHDAY_SOURCE = 'JumpShotz Website';
 

@@ -6,7 +6,7 @@ import {
   ADULT_FOOD,
   ADULT_MENUS,
   BIRTHDAY_SOURCE,
-  BIRTHDAY_WEBHOOK_URL,
+  BIRTHDAY_ENDPOINT,
   CAKE_TYPES,
   CAKE_YES,
   EQUIPMENT_PRICE,
@@ -239,12 +239,18 @@ export default function BirthdayParties() {
     try {
       // A bot filled the hidden field: show success but send nothing.
       if (!honeypotRef.current?.value) {
-        const res = await fetch(BIRTHDAY_WEBHOOK_URL, {
+        const res = await fetch(BIRTHDAY_ENDPOINT, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload),
         });
-        if (!res.ok) throw new Error(`Webhook responded ${res.status}`);
+        if (!res.ok) {
+          const body = await res.json().catch(() => ({}));
+          // 400 (missing answers) and 429 (too many tries) carry a message for the parent.
+          const err = new Error(`Birthday request responded ${res.status}`);
+          err.userMessage = [400, 429].includes(res.status) ? body.error : '';
+          throw err;
+        }
       }
       setSubmitted({
         parentName: form.parentName,
@@ -260,7 +266,8 @@ export default function BirthdayParties() {
     } catch (err) {
       console.error('Birthday party request failed:', err);
       setError(
-        `Something went wrong sending your request. Please try again, or call us at ${CONTACT.phoneDisplay}.`
+        err.userMessage ||
+          `Something went wrong sending your request. Please try again, or call us at ${CONTACT.phoneDisplay}.`
       );
     } finally {
       setSending(false);
