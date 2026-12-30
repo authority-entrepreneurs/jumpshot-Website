@@ -1133,3 +1133,22 @@ p:last-child {
     transition: none !important;
   }
 }
+
+/* Hero with a right-hand column (PageHero's `aside`): copy left, media right. */
+.page-hero__inner--split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: clamp(28px, 4vw, 56px);
+  align-items: center;
+}
+.page-hero__inner--split > * {
+  max-width: none;
+}
+.page-hero__copy > * {
+  max-width: 760px;
+}
+@media (max-width: 900px) {
+  .page-hero__inner--split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
