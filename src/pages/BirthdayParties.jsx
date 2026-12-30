@@ -283,6 +283,24 @@ export default function BirthdayParties() {
         </p>
       </PageHero>
 
+      <section className="section section--tint bp-video-section" aria-labelledby="bp-video-title">
+        <div className="container container--narrow">
+          <h2 className="section-title bp-video__title" id="bp-video-title">
+            See a JumpShotz party
+          </h2>
+          <div className="bp-video">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/UqSDiboxWdk?rel=0"
+              title="BWC Jumpshotz Birthday Parties video"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
+        </div>
+      </section>
+
       <section className="section section--tint bp">
         <div className="container">
           {submitted ? (
