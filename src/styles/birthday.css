@@ -6,6 +6,32 @@
   color: rgba(255, 255, 255, 0.86);
 }
 
+/* ---------- Party video ---------- */
+/* Shares the form section's background, so only one gap is needed between them. */
+.section.bp-video-section {
+  padding-bottom: clamp(36px, 5vw, 56px);
+}
+.bp-video-section + .section.bp {
+  padding-top: 0;
+}
+.bp-video__title {
+  margin-bottom: 28px;
+  text-align: center;
+}
+.bp-video {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--black);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+}
+.bp-video iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 .bp-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 360px;
